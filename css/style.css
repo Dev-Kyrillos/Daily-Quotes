@@ -1,0 +1,39 @@
+body {
+    background-color: #213448;
+}
+div {
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;
+    padding: 10px;
+}
+h1 {
+    color: #547792;
+    font-size: 80px;
+    text-align: center;
+}
+p {
+    color: #94B4C1;
+    font-size: 30px;
+    text-align: center;
+}
+button {
+    color: #213448;
+    background-color: #ECEFCA;
+    font-size: 20px;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #94B4C1;
+    color: #ECEFCA;
+}   
+.quote {
+    color: #ff9900;
+}
+.author {
+    color: #664b00;
+}
